@@ -1,0 +1,66 @@
+body{
+    background-image: url(image/background-image.jpg);
+}
+header{
+    color: black;
+    text-align: center;
+    text-decoration: underline darkblue;
+    border: solid black;
+    background-color: antiquewhite;
+}
+.navbar{
+    background-color: beige;
+}
+.nav{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: ridge ;
+    border-radius: 10px;
+
+}
+a{
+    color: aqua;
+    text-decoration: none;
+    background-color: black;
+}
+li{
+    text-align: center;
+    padding: 10px;
+}
+h2{
+    color: blue;
+    text-decoration: underline;
+}
+p{
+    color: beige;
+}
+#skills{
+    color: rgb(233, 226, 226);
+    background-color: black;
+}
+#about{
+    background-color: black;
+}
+#projects{
+    background-color: black;
+    color: beige;
+}
+#cv{
+    background-color: black;
+    color: beige;
+}
+#contact{
+    background-color: black;
+    color: beige;
+}
+#home{
+    background-color: black;
+    color: beige;
+}
+footer{
+    text-align: center;
+    background-color: rgb(102, 196, 26);
+    border: solid black;
+}
